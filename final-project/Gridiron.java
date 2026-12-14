@@ -111,7 +111,12 @@ public class Gridiron extends CustomAssembly{
             say("TOUCHDOWN! Points " + score + "\n");
             return;
         }
-        if (ball < 1) ball = 1;   // safeties are not in the prototype yet
+        if (ball < 1){
+            // there are no safeties so the ball stops at my own 1
+            // only count the yards that were really lost
+            yards = 1 - (ball - yards);
+            ball = 1;
+        }
         RegisterFile.updateRegister(BALL, ball);
 
         if (yards >= togo){

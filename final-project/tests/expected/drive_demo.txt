@@ -1,0 +1,17 @@
+Gridiron demo. One drive starting at my own 25
+Kickoff. Ball at own 25
+1st and 10 at own 25 > rush for 7. Now 2nd and 3
+2nd and 3 at own 32 > rush for 7. First down at own 39
+1st and 10 at own 39 > rush for 7. Now 2nd and 3
+2nd and 3 at own 46 > rush for 7. First down at opp 47
+1st and 10 at opp 47 > rush for 7. Now 2nd and 3
+2nd and 3 at opp 40 > rush for 7. First down at opp 33
+1st and 10 at opp 33 > rush for 7. Now 2nd and 3
+2nd and 3 at opp 26 > rush for 7. First down at opp 19
+1st and 10 at opp 19 > rush for 7. Now 2nd and 3
+2nd and 3 at opp 12 > rush for 7. First down at opp 5
+1st and 5 at opp 5 > rush for 7. TOUCHDOWN! Points 6
+Extra point is good. Points 7
+Points on the board 7
+Final whistle. Points 7
+
